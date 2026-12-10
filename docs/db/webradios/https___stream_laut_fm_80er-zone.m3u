@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTINF:-1,80er-Zone
+#EXTGENRE:80's
+#PLAYLIST:80er-Zone
+#EXTIMG:https___stream_laut_fm_80er-zone.webp
+#HOMEPAGE:https://www.radio.at/s/lautfm-80er-zone
+#COUNTRY:Austria
+#REGION:
+#LANGUAGE:German
+#DESCRIPTION:
+#CODEC:MP3
+#BITRATE:128
+#ADDED:1796845947
+#LASTMODIFIED:1796845947
+https://stream.laut.fm/80er-zone
