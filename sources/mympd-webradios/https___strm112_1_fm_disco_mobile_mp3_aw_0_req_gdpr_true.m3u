@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTINF:-1,1.FM Disco
+#EXTGENRE:Disco
+#PLAYLIST:1.FM Disco
+#EXTIMG:https___strm112_1_fm_disco_mobile_mp3_aw_0_req_gdpr_true.webp
+#HOMEPAGE:https://www.1.fm/station/disco
+#COUNTRY:USA
+#REGION:
+#LANGUAGE:english
+#DESCRIPTION:
+#CODEC:
+#BITRATE:
+#ADDED:1798794138
+#LASTMODIFIED:1798794138
+https://strm112.1.fm/disco_mobile_mp3?aw_0_req.gdpr=true
